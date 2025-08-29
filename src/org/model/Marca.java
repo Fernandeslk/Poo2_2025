@@ -1,5 +1,7 @@
 package org.model;
 
+import java.util.List;
+
 public class Marca {
     private long id;
     private String nome;
